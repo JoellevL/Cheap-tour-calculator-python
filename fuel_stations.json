@@ -1,0 +1,555 @@
+
+[
+  {
+    "name": "Fieten Olie Westerhaar",
+    "city": "Westerhaar-Vriezenveensewijk",
+    "lat": 52.4552,
+    "lng": 6.6148,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.079},
+      {"fuelType": "diesel(b7)", "price": 1.899},
+      {"fuelType": "lpg", "price": 0.949}
+    ]
+  },
+  {
+    "name": "Weitzelpoort Brandstoffencentrum",
+    "city": "Vriezenveen",
+    "lat": 52.4088,
+    "lng": 6.6274,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.119},
+      {"fuelType": "diesel(b7)", "price": 1.939},
+      {"fuelType": "lpg", "price": 0.959}
+    ]
+  },
+  {
+    "name": "TinQ Almelo (Aadorp)",
+    "city": "Almelo",
+    "lat": 52.3682,
+    "lng": 6.6521,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.089},
+      {"fuelType": "diesel(b7)", "price": 1.919},
+      {"fuelType": "lpg", "price": 0.939}
+    ]
+  },
+  {
+    "name": "Tango Hengelo (Bornsestraat)",
+    "city": "Hengelo",
+    "lat": 52.2741,
+    "lng": 6.8014,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.099},
+      {"fuelType": "diesel(b7)", "price": 1.949},
+      {"fuelType": "lpg", "price": 0.969}
+    ]
+  },
+  {
+    "name": "AVIA XPress Enschede",
+    "city": "Enschede",
+    "lat": 52.2183,
+    "lng": 6.8958,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.129},
+      {"fuelType": "diesel(b7)", "price": 1.969},
+      {"fuelType": "lpg", "price": 0.989}
+    ]
+  },
+  {
+    "name": "Kuster Olie Olst",
+    "city": "Olst",
+    "lat": 52.3372,
+    "lng": 6.1114,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.149},
+      {"fuelType": "diesel(b7)", "price": 1.979},
+      {"fuelType": "lpg", "price": 0.999}
+    ]
+  },
+  {
+    "name": "Tamoil Zwolle (Marslanden)",
+    "city": "Zwolle",
+    "lat": 52.4986,
+    "lng": 6.1264,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.069},
+      {"fuelType": "diesel(b7)", "price": 1.889},
+      {"fuelType": "lpg", "price": 0.929}
+    ]
+  },
+  {
+    "name": "TotalEnergies Snelwegstation De Grift (A28)",
+    "city": "Nieuwleusen",
+    "lat": 52.5694,
+    "lng": 6.1822,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.479},
+      {"fuelType": "diesel(b7)", "price": 2.279},
+      {"fuelType": "lpg", "price": 1.229}
+    ]
+  },
+  {
+    "name": "Shell Snelwegstation De Lutte (A1)",
+    "city": "De Lutte",
+    "lat": 52.3175,
+    "lng": 6.9882,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.489},
+      {"fuelType": "diesel(b7)", "price": 2.299},
+      {"fuelType": "lpg", "price": 1.249}
+    ]
+  },
+  {
+    "name": "TinQ Vroomshoop (Achterstraat)",
+    "city": "Vroomshoop",
+    "lat": 52.4611,
+    "lng": 6.5623,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.089},
+      {"fuelType": "diesel(b7)", "price": 1.909},
+      {"fuelType": "lpg", "price": 0.949}
+    ]
+  },
+  {
+    "name": "Tango Almelo (Wierdensestraat)",
+    "city": "Almelo",
+    "lat": 52.355,
+    "lng": 6.641,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.099},
+      {"fuelType": "diesel(b7)", "price": 1.929},
+      {"fuelType": "lpg", "price": 0.959}
+    ]
+  },
+  {
+    "name": "Shell Enschede (Westerval)",
+    "city": "Enschede",
+    "lat": 52.215,
+    "lng": 6.852,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.249},
+      {"fuelType": "diesel(b7)", "price": 2.059},
+      {"fuelType": "lpg", "price": 1.059}
+    ]
+  },
+  {
+    "name": "BP Deventer (Zandweerd)",
+    "city": "Deventer",
+    "lat": 52.268,
+    "lng": 6.145,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.229},
+      {"fuelType": "diesel(b7)", "price": 2.049},
+      {"fuelType": "lpg", "price": 1.039}
+    ]
+  },
+  {
+    "name": "Fieten Olie Hardenberg",
+    "city": "Hardenberg",
+    "lat": 52.576,
+    "lng": 6.621,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.069},
+      {"fuelType": "diesel(b7)", "price": 1.889},
+      {"fuelType": "lpg", "price": 0.929}
+    ]
+  },
+  {
+    "name": "Esso Kampen (Flevoweg)",
+    "city": "Kampen",
+    "lat": 52.551,
+    "lng": 5.899,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.219},
+      {"fuelType": "diesel(b7)", "price": 2.029},
+      {"fuelType": "lpg", "price": 1.019}
+    ]
+  },
+  {
+    "name": "Tango Ommen (Prinses Julianastraat)",
+    "city": "Ommen",
+    "lat": 52.512,
+    "lng": 6.418,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.099},
+      {"fuelType": "diesel(b7)", "price": 1.919},
+      {"fuelType": "lpg", "price": 0.949}
+    ]
+  },
+  {
+    "name": "AVIA Nijverdal",
+    "city": "Nijverdal",
+    "lat": 52.344,
+    "lng": 6.463,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.139},
+      {"fuelType": "diesel(b7)", "price": 1.959},
+      {"fuelType": "lpg", "price": 0.979}
+    ]
+  },
+  {
+    "name": "TinQ Rijssen (Reggesingel)",
+    "city": "Rijssen",
+    "lat": 52.311,
+    "lng": 6.522,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.089},
+      {"fuelType": "diesel(b7)", "price": 1.909},
+      {"fuelType": "lpg", "price": 0.939}
+    ]
+  },
+  {
+    "name": "TotalEnergies Raalte",
+    "city": "Raalte",
+    "lat": 52.385,
+    "lng": 6.275,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.219},
+      {"fuelType": "diesel(b7)", "price": 2.039},
+      {"fuelType": "lpg", "price": 1.029}
+    ]
+  },
+  {
+    "name": "Niko Oldenzaal",
+    "city": "Oldenzaal",
+    "lat": 52.308,
+    "lng": 6.915,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.079},
+      {"fuelType": "diesel(b7)", "price": 1.899},
+      {"fuelType": "lpg", "price": 0.949}
+    ]
+  },
+  {
+    "name": "Shell Borne",
+    "city": "Borne",
+    "lat": 52.301,
+    "lng": 6.742,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.239},
+      {"fuelType": "diesel(b7)", "price": 2.049},
+      {"fuelType": "lpg", "price": 1.049}
+    ]
+  },
+  {
+    "name": "Tango Goor",
+    "city": "Goor",
+    "lat": 52.231,
+    "lng": 6.584,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.099},
+      {"fuelType": "diesel(b7)", "price": 1.919},
+      {"fuelType": "lpg", "price": 0.959}
+    ]
+  },
+  {
+    "name": "AVIA Tubbergen",
+    "city": "Tubbergen",
+    "lat": 52.405,
+    "lng": 6.782,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.129},
+      {"fuelType": "diesel(b7)", "price": 1.949},
+      {"fuelType": "lpg", "price": 0.969}
+    ]
+  },
+  {
+    "name": "TinQ Den Ham",
+    "city": "Den Ham",
+    "lat": 52.464,
+    "lng": 6.495,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.089},
+      {"fuelType": "diesel(b7)", "price": 1.909},
+      {"fuelType": "lpg", "price": 0.939}
+    ]
+  },
+  {
+    "name": "Texaco Zwolle (Zwartewaterallee)",
+    "city": "Zwolle",
+    "lat": 52.525,
+    "lng": 6.095,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.229},
+      {"fuelType": "diesel(b7)", "price": 2.049},
+      {"fuelType": "lpg", "price": 1.039}
+    ]
+  },
+  {
+    "name": "BP Hengelo (Zuiderval)",
+    "city": "Hengelo",
+    "lat": 52.251,
+    "lng": 6.812,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.249},
+      {"fuelType": "diesel(b7)", "price": 2.069},
+      {"fuelType": "lpg", "price": 1.059}
+    ]
+  },
+  {
+    "name": "Fieten Olie Dedemsvaart",
+    "city": "Dedemsvaart",
+    "lat": 52.599,
+    "lng": 6.458,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.069},
+      {"fuelType": "diesel(b7)", "price": 1.889},
+      {"fuelType": "lpg", "price": 0.929}
+    ]
+  },
+  {
+    "name": "Tango Kampen",
+    "city": "Kampen",
+    "lat": 52.548,
+    "lng": 5.915,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.099},
+      {"fuelType": "diesel(b7)", "price": 1.919},
+      {"fuelType": "lpg", "price": 0.949}
+    ]
+  },
+  {
+    "name": "Shell Deventer (De Snippeling)",
+    "city": "Deventer",
+    "lat": 52.253,
+    "lng": 6.185,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.259},
+      {"fuelType": "diesel(b7)", "price": 2.069},
+      {"fuelType": "lpg", "price": 1.069}
+    ]
+  },
+  {
+    "name": "TinQ Enschede (Gronausestraat)",
+    "city": "Enschede",
+    "lat": 52.212,
+    "lng": 6.932,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.089},
+      {"fuelType": "diesel(b7)", "price": 1.919},
+      {"fuelType": "lpg", "price": 0.949}
+    ]
+  },
+  {
+    "name": "Argos Oldenzaal",
+    "city": "Oldenzaal",
+    "lat": 52.315,
+    "lng": 6.931,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.099},
+      {"fuelType": "diesel(b7)", "price": 1.929},
+      {"fuelType": "lpg", "price": 0.959}
+    ]
+  },
+  {
+    "name": "Sakar Staphorst (A28)",
+    "city": "Staphorst",
+    "lat": 52.645,
+    "lng": 6.212,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.469},
+      {"fuelType": "diesel(b7)", "price": 2.269},
+      {"fuelType": "lpg", "price": 1.219}
+    ]
+  },
+  {
+    "name": "AVIA Wierden",
+    "city": "Wierden",
+    "lat": 52.358,
+    "lng": 6.592,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.119},
+      {"fuelType": "diesel(b7)", "price": 1.939},
+      {"fuelType": "lpg", "price": 0.969}
+    ]
+  },
+  {
+    "name": "Fieten Olie Vriezenveen",
+    "city": "Vriezenveen",
+    "lat": 52.412,
+    "lng": 6.612,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.079},
+      {"fuelType": "diesel(b7)", "price": 1.899},
+      {"fuelType": "lpg", "price": 0.949}
+    ]
+  },
+  {
+    "name": "Esso Almelo (Henriëtte Roland Holstlaan)",
+    "city": "Almelo",
+    "lat": 52.338,
+    "lng": 6.645,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.239},
+      {"fuelType": "diesel(b7)", "price": 2.049},
+      {"fuelType": "lpg", "price": 1.049}
+    ]
+  },
+  {
+    "name": "Tango Dalfsen",
+    "city": "Dalfsen",
+    "lat": 52.505,
+    "lng": 6.255,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.099},
+      {"fuelType": "diesel(b7)", "price": 1.919},
+      {"fuelType": "lpg", "price": 0.949}
+    ]
+  },
+  {
+    "name": "TinQ Steenwijk",
+    "city": "Steenwijk",
+    "lat": 52.785,
+    "lng": 6.122,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.089},
+      {"fuelType": "diesel(b7)", "price": 1.909},
+      {"fuelType": "lpg", "price": 0.939}
+    ]
+  },
+  {
+    "name": "TotalEnergies Snelwegstation Lonnekermeer (A1)",
+    "city": "Hengelo",
+    "lat": 52.298,
+    "lng": 6.845,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.489},
+      {"fuelType": "diesel(b7)", "price": 2.299},
+      {"fuelType": "lpg", "price": 1.249}
+    ]
+  },
+  {
+    "name": "BP Zwolle (Blaloweg)",
+    "city": "Zwolle",
+    "lat": 52.511,
+    "lng": 6.065,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.249},
+      {"fuelType": "diesel(b7)", "price": 2.059},
+      {"fuelType": "lpg", "price": 1.059}
+    ]
+  },
+  {
+    "name": "Fieten Olie Raalte",
+    "city": "Raalte",
+    "lat": 52.392,
+    "lng": 6.282,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.069},
+      {"fuelType": "diesel(b7)", "price": 1.889},
+      {"fuelType": "lpg", "price": 0.929}
+    ]
+  },
+  {
+    "name": "Tango Rijssen",
+    "city": "Rijssen",
+    "lat": 52.305,
+    "lng": 6.515,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.099},
+      {"fuelType": "diesel(b7)", "price": 1.919},
+      {"fuelType": "lpg", "price": 0.949}
+    ]
+  },
+  {
+    "name": "Shell Haaksbergen",
+    "city": "Haaksbergen",
+    "lat": 52.158,
+    "lng": 6.745,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.239},
+      {"fuelType": "diesel(b7)", "price": 2.049},
+      {"fuelType": "lpg", "price": 1.049}
+    ]
+  },
+  {
+    "name": "AVIA Losser",
+    "city": "Losser",
+    "lat": 52.262,
+    "lng": 7.005,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.129},
+      {"fuelType": "diesel(b7)", "price": 1.949},
+      {"fuelType": "lpg", "price": 0.969}
+    ]
+  },
+  {
+    "name": "TinQ Delden",
+    "city": "Delden",
+    "lat": 52.265,
+    "lng": 6.712,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.089},
+      {"fuelType": "diesel(b7)", "price": 1.909},
+      {"fuelType": "lpg", "price": 0.939}
+    ]
+  },
+  {
+    "name": "Argos Hasselt",
+    "city": "Hasselt",
+    "lat": 52.592,
+    "lng": 6.092,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.109},
+      {"fuelType": "diesel(b7)", "price": 1.929},
+      {"fuelType": "lpg", "price": 0.959}
+    ]
+  },
+  {
+    "name": "Tamoil Genemuiden",
+    "city": "Genemuiden",
+    "lat": 52.625,
+    "lng": 6.035,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.079},
+      {"fuelType": "diesel(b7)", "price": 1.899},
+      {"fuelType": "lpg", "price": 0.939}
+    ]
+  },
+  {
+    "name": "Shell Snelwegstation De Tol (A1)",
+    "city": "Holten",
+    "lat": 52.288,
+    "lng": 6.415,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.479},
+      {"fuelType": "diesel(b7)", "price": 2.289},
+      {"fuelType": "lpg", "price": 1.239}
+    ]
+  },
+  {
+    "name": "Fieten Olie Enter",
+    "city": "Enter",
+    "lat": 52.295,
+    "lng": 6.575,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.069},
+      {"fuelType": "diesel(b7)", "price": 1.889},
+      {"fuelType": "lpg", "price": 0.929}
+    ]
+  },
+  {
+    "name": "Tango Ommen (Varsen)",
+    "city": "Ommen",
+    "lat": 52.518,
+    "lng": 6.375,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.099},
+      {"fuelType": "diesel(b7)", "price": 1.919},
+      {"fuelType": "lpg", "price": 0.949}
+    ]
+  },
+  {
+    "name": "TinQ Heino",
+    "city": "Heino",
+    "lat": 52.435,
+    "lng": 6.235,
+    "prices": [
+      {"fuelType": "euro95(e10)", "price": 2.089},
+      {"fuelType": "diesel(b7)", "price": 1.909},
+      {"fuelType": "lpg", "price": 0.939}
+    ]
+  }
+]
+
+
